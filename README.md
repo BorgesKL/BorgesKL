@@ -16,3 +16,17 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=plastic&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=plastic&logo=rabbitmq&logoColor=white" />
 </div>
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/eduardo-borges-locatelli-829917178/" target="_blank">
+    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?plastic&logo=linkedin&logoColor=white" target="_blank">
+  </a> 
+  
+  <a href="https://instagram.com/edu_locatelli/" target="_blank">
+    <img src="https://img.shields.io/badge/-Instagram-%23E4405F?plastic&logo=instagram&logoColor=white" target="_blank">
+  </a>
+
+  <a href="mailto:Eduardo_Borges523@outlook.com">
+    <img src="https://img.shields.io/badge/-Outlook-0078D4?plastic&logo=microsoft-outlook&logoColor=white" target="_blank">
+</a>
+</div>
